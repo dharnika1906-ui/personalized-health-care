@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Health Report</title>
+<link rel="stylesheet" href="report.css">
+</head>
+<body>
+  <div class="form-container">
+    <h1>Upload Health Report</h1>
+    <p>Fill all the details below to upload your medical report.</p>
+    
+    <form id="healthReportForm">
+      <div class="form-grid">
+        <div class="input-group">
+          <label>Report Name</label>
+          <input type="text" name="reportName" placeholder="Enter report name" required>
+        </div>
+
+        <div class="input-group">
+          <label>Category</label>
+          <select name="category" required>
+            <option value="" disabled selected>Select Category</option>
+            <option>Blood Test</option>
+            <option>Scan / X-ray</option>
+            <option>Prescription</option>
+            <option>Bill</option>
+            <option>Vaccination</option>
+          </select>
+        </div>
+
+        <div class="input-group">
+          <label>Doctor</label>
+          <input type="text" name="doctor" placeholder="Doctor's name" required>
+        </div>
+
+        <div class="input-group">
+          <label>Hospital</label>
+          <input type="text" name="hospital" placeholder="Hospital name" required>
+        </div>
+
+        <div class="input-group">
+          <label>Date</label>
+          <input type="date" name="date" required>
+        </div>
+
+        <div class="input-group">
+          <label>Upload File</label>
+          <input type="file" name="file" accept=".pdf,.jpg,.png" required>
+        </div>
+      </div>
+
+      <button type="submit" class="submit-btn">💾 Upload Report</button>
+    </form>
+  </div>
+
+<script src="report.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Health Report</title>
+<link rel="stylesheet" href="sum.css">
+</head>
+<body>
+ <section class="health-summary">
+  <h2>Health Summary</h2>
+  <p>View your vital trends at a glance.</p>
+
+  <div class="charts-grid">
+    <div class="chart-card">
+      <canvas id="bpChart"></canvas>
+      <h4>Blood Pressure</h4>
+    </div>
+    <div class="chart-card">
+      <canvas id="sugarChart"></canvas>
+      <h4>Sugar Level</h4>
+    </div>
+    <div class="chart-card">
+      <canvas id="weightChart"></canvas>
+      <h4>Weight</h4>
+    </div>
+    <div class="chart-card">
+      <canvas id="bmiChart"></canvas>
+      <h4>BMI</h4>
+    </div>
+  </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="sum.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="sum.js"></script>
+</body>

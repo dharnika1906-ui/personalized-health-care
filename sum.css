@@ -1,0 +1,52 @@
+.health-summary {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 51, 102, 0.12);
+  margin-bottom: 20px;
+}
+
+.health-summary h2 {
+  color: #003366;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.health-summary p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.charts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.chart-card {
+  background-color: #f8fbff;
+  border: 1px solid #dbe7f3;
+  border-radius: 15px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(0, 51, 102, 0.08);
+  transition: all 0.3s ease;
+}
+
+.chart-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0, 51, 102, 0.15);
+}
+
+.chart-card canvas {
+  max-width: 250px;
+  max-height: 250px;
+}
+
+.chart-card h4 {
+  margin-top: 15px;
+  color: #003366;
+  font-weight: 600;
+}

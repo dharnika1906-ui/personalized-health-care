@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Medicine Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="medicine.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2><span style="font-size:22px;"></span> MediTrack</h2>
+      <ul>
+        <li class="active">➕ Add Medicine</li>
+        <li onclick="window.location.href='stock.html'">📋 Stock List</li>
+        <li onclick="window.location.href='expiry.html'">📋 Expiry List</li>
+        
+        <li>❓ Help</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header>
+        <h1>Medicine Stock & Expiry Dashboard</h1>
+        <p>Keep your medical inventory organized, smart, and up-to-date.</p>
+      </header>
+
+      <section class="form-section fade-in">
+        <form id="medicineForm">
+          <div class="form-grid">
+            <div class="input-group">
+              <label>Medicine Name</label>
+              <input type="text" id="medicineName" placeholder="Enter medicine name" required>
+            </div>
+
+            <div class="input-group">
+              <label>Expiry Date</label>
+              <input type="date" id="expiryDate" required>
+            </div>
+
+            <div class="input-group">
+              <label>Category</label>
+              <select id="category" required>
+                <option value="" disabled selected>Select Category</option>
+                <option>Tablet</option>
+                <option>Syrup</option>
+                <option>Injection</option>
+                <option>Ointment</option>
+              </select>
+            </div>
+
+            <div class="input-group">
+              <label>Quantity</label>
+              <input type="number" id="quantity" placeholder="Enter quantity" required>
+            </div>
+
+            <div class="input-group">
+              <label>Upload Photo</label>
+              <input type="file" id="medicinePhoto" accept="image/*" required>
+            </div>
+          </div>
+
+          <button type="submit" class="add-btn">💾 Save Medicine</button>
+          
+
+
+
+        </form>
+      </section>
+    </main>
+  </div>
+  
+
+  <script src="medicine.js"></script>
+</body>
+</html>

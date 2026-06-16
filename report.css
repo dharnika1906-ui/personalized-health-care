@@ -1,0 +1,111 @@
+/* ===== Base Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #eef4fa;
+  color: #333;
+}
+
+.form-container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 51, 102, 0.12);
+}
+
+/* ===== Heading ===== */
+h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  text-align: center;
+  color: #003366;
+}
+
+p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* ===== Form Grid ===== */
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #003366;
+}
+
+.input-group input,
+.input-group select {
+  padding: 12px;
+  border: 1px solid #c5d3e0;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #f8fbff;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus {
+  border-color: #003366;
+  outline: none;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(0, 51, 102, 0.15);
+}
+
+/* ===== Submit Button ===== */
+.submit-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 12px;
+  background-color: #003366;
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #004080;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 51, 102, 0.2);
+}
+
+/* ===== Fade-in Animation ===== */
+.form-container {
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

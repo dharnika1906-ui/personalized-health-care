@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctor Consultant Log</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="consult.css">
+</head>
+<body>
+  <div class="dashboard-container">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <h2>DocTrack</h2>
+      <ul>
+        <li class="active">➕ Add Consultation</li>
+        <li onclick="window.location.href='log.html'">📋 Consultation Logs</li>
+        <li>❓ Help</li>
+      </ul>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header>
+        <h1>Doctor Consultant Log</h1>
+        <p>Keep track of your consultations, prescriptions, and appointments efficiently.</p>
+      </header>
+
+      <section class="form-section fade-in">
+        <form id="consultForm">
+          <div class="form-grid">
+            <div class="input-group">
+              <label>Doctor's Name</label>
+              <input type="text" id="patientName" placeholder="Enter patient name" required>
+            </div>
+
+            <div class="input-group">
+              <label>Today's Date</label>
+              <input type="date" id="todayDate" readonly>
+            </div>
+
+            <div class="input-group">
+              <label>Next Appointment Date</label>
+              <input type="date" id="nextAppointment" required>
+            </div>
+
+            <div class="input-group">
+              <label>Doctor's Prescription Upload</label>
+              <input type="file" id="prescriptionPhoto" accept="image/*">
+            </div>
+
+            <div class="input-group full-width">
+              <label>Consultation Notes</label>
+              <textarea id="notes" rows="4" placeholder="Enter what doctor told during session..." required></textarea>
+            </div>
+
+          
+          </div>
+
+          <button type="submit" class="add-btn">💾 Save Consultation</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="consult.js"></script>
+</body>
+</html>

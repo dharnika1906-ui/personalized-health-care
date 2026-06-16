@@ -1,0 +1,171 @@
+/* ===== Base Styling ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #eef4fa;
+  color: #333;
+}
+
+/* ===== Dashboard Layout ===== */
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===== Sidebar ===== */
+.sidebar {
+  width: 220px;
+  background-color: #003366;
+  color: #fff;
+  padding: 20px;
+  box-shadow: 4px 0 15px rgba(0, 51, 102, 0.15);
+}
+
+.sidebar h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  padding: 12px 10px;
+  cursor: pointer;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: all 0.3s ease;
+}
+
+.sidebar ul li.active,
+.sidebar ul li:hover {
+  background-color: #004080;
+}
+
+/* ===== Main Content ===== */
+.main-content {
+  flex: 1;
+  padding: 30px;
+}
+
+header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #003366;
+}
+
+header p {
+  font-size: 15px;
+  color: #555;
+  margin-top: 8px;
+  margin-bottom: 20px;
+}
+
+/* ===== Form Section ===== */
+.form-section {
+  background-color: #fff;
+  padding: 25px 20px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 51, 102, 0.12);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #003366;
+}
+
+.input-group input,
+.input-group textarea {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #c5d3e0;
+  font-size: 14px;
+  background-color: #f8fbff;
+  transition: all 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  outline: none;
+  border-color: #003366;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(0, 51, 102, 0.15);
+}
+
+.input-group.full-width {
+  grid-column: 1 / -1;
+}
+
+/* ===== Submit Button ===== */
+.add-btn {
+  margin-top: 20px;
+  padding: 12px;
+  width: 100%;
+  background-color: #003366;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #004080;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 51, 102, 0.2);
+}
+
+/* ===== Fade-in Animation ===== */
+.fade-in {
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 900px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,131 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #eef4fa;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 80%;
+  margin: 40px auto;
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 51, 102, 0.15);
+  padding: 35px 50px;
+}
+
+/* Main Title */
+h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+/* Section Titles */
+h3 {
+  color: #003366;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  border-left: 5px solid #003366;
+  padding-left: 10px;
+}
+
+.section {
+  margin-bottom: 25px;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+label {
+  font-weight: 500;
+  margin-bottom: 6px;
+  color: #003366;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"],
+input[type="email"],
+textarea,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #c5d3e0;
+  border-radius: 8px;
+  font-size: 15px;
+  background-color: #f8fbff;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #003366;
+  background-color: #fff;
+  box-shadow: 0 0 8px rgba(0, 51, 102, 0.15);
+}
+
+textarea {
+  resize: none;
+  height: 70px;
+}
+
+/* Buttons */
+.btn-group {
+  text-align: center;
+  margin-top: 30px;
+}
+
+button {
+  background: #003366;
+  border: none;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  margin: 0 10px;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #004a94;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 15px rgba(0, 51, 102, 0.25);
+}
+
+/* Hidden Buttons */
+#saveBtn,
+#cancelBtn {
+  display: none;
+}
+
+/* Readonly Fields */
+.readonly {
+  background-color: #e8eef5;
+  pointer-events: none;
+}
+
+/* Optional Nice Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #003366;
+  border-radius: 10px;
+}

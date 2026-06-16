@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Profile</title>
+  <link rel="stylesheet" href="profile.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Patient Complete Profile</h2>
+
+    <form id="profileForm">
+      <!-- Personal Info -->
+      <div class="section">
+        <h3>🧍‍♀ Personal Information</h3>
+        <div class="row">
+          <div class="col">
+            <label>Full Name</label>
+            <input type="text" name="name" value="Dharnika Arumugam" readonly class="readonly">
+          </div>
+          <div class="col">
+            <label>Age</label>
+            <input type="number" name="age" value="17" readonly class="readonly">
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col">
+            <label>Gender</label>
+            <select name="gender" disabled class="readonly">
+              <option selected>Female</option>
+              <option>Male</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="col">
+            <label>Blood Group</label>
+            <input type="text" name="blood_group" value="B+" readonly class="readonly">
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="section">
+        <h3>📞 Contact Information</h3>
+        <div class="row">
+          <div class="col">
+            <label>Email ID</label>
+            <input type="email" name="email" value="dharnika@example.com" readonly class="readonly">
+          </div>
+          <div class="col">
+            <label>Contact Number</label>
+            <input type="text" name="contact" value="+91 9876543210" readonly class="readonly">
+          </div>
+        </div>
+
+        <label>Address</label>
+        <textarea name="address" readonly class="readonly">No. 12, ABC Street, Madurai</textarea>
+
+        <label>Emergency Contact (Name & Number)</label>
+        <textarea name="emergency_contact" readonly class="readonly">Anitha - +91 9998887776</textarea>
+      </div>
+
+      <!-- Medical Info -->
+      <div class="section">
+        <h3>💊 Medical Details</h3>
+        <label>Medical History</label>
+        <textarea name="medical_history" readonly class="readonly">Asthma since childhood</textarea>
+
+        <label>Current Medications</label>
+        <textarea name="current_medications" readonly class="readonly">Ventolin Inhaler - Twice a day</textarea>
+
+        <label>Allergies</label>
+        <textarea name="allergies" readonly class="readonly">Penicillin</textarea>
+
+        <label>Chronic Conditions</label>
+        <textarea name="chronic_conditions" readonly class="readonly">None</textarea>
+      </div>
+
+      <!-- Appointment Info -->
+      <div class="section">
+        <h3>🩺 Visit Summary</h3>
+        <label>Last Visited Doctor</label>
+        <input type="text" name="last_doctor" value="Dr. Priya Ram" readonly class="readonly">
+
+        <label>Last Visit Date</label>
+        <input type="text" name="last_visit_date" value="2025-10-01" readonly class="readonly">
+
+        <label>Next Appointment Date</label>
+        <input type="text" name="next_appointment" value="2025-10-15" readonly class="readonly">
+      </div>
+
+      <!-- Buttons -->
+      <div class="btn-group">
+        <div class="btn-group">
+    <button type="button" class="home-btn" onclick="window.location.href='admin.html'">
+        Home
+    </button>
+
+        <button type="button" id="editBtn">Edit</button>
+        <button type="button" id="saveBtn">Save</button>
+        <button type="button" id="cancelBtn">Cancel</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="profile.js"></script>
+</body>
+</html>
